@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Little Star",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-o", "little-star.exe",
+        "src/main.cpp",
+        "src/scene1.cpp",
+        "src/scene2.cpp",
+        "src/scene3.cpp",
+        "src/scene4.cpp",
+        "src/scene5.cpp",
+        "-I", "include",
+        "-I", "C:/mingw64/include",
+        "-L", "C:/mingw64/lib",
+        "-lfreeglut",
+        "-lopengl32",
+        "-lglu32",
+        "-std=c++17"
+      ],
+      "options": {
+        "shell": {
+          "executable": "cmd.exe",
+          "args": ["/d", "/c"]
+        }
+      },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
